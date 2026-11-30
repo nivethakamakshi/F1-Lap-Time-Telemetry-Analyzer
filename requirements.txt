@@ -1,0 +1,19 @@
+# F1 Lap Time and Telemetry Analyzer - pinned dependencies
+# Verified on Python 3.10 (the minimum supported version).
+# OpenF1 and demo data sources use only the standard library and the packages below.
+
+# Data access and analysis
+fastf1==3.9.2
+pandas==2.3.3
+numpy==2.2.6
+
+# Visualisation and dashboard
+matplotlib==3.10.9
+seaborn==0.13.2
+streamlit==1.65.0
+
+# Testing
+pytest==9.2.0
+
+# Notebook (notebooks/exploration.ipynb)
+jupyterlab==4.6.6
